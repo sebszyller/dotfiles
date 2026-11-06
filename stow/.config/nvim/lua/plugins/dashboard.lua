@@ -8,7 +8,7 @@ return {
         disable_move = true,
         config = {
             footer = {},
-            mru = { enable = true, cwd_only = true, limit = 5 },
+            mru = { enable = false },
             packages = { enable = true },
             project = { enable = false },
             week_header = { enable = true },
