@@ -1,6 +1,6 @@
 return {
     "zbirenbaum/copilot.lua",
-    commit = "a064570939f23ef155698654c98c81e0fc2dc54a",
+    version = "3.2.2",
     event = "LspAttach",
     dependencies = {
         { "fang2hou/blink-copilot", commit = "7ad8209b2f880a2840c94cdcd80ab4dc511d4f39" },
@@ -8,7 +8,7 @@ return {
     cmd = "Copilot",
     config = function()
         require("copilot").setup({
-            copilot_model = "claude-sonnet-4-5",
+            copilot_model = "gpt-41-copilot",
             panel = { enabled = false },
             suggestion = { enabled = false },
             filetypes = {
