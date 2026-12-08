@@ -22,7 +22,7 @@ function cmd_exists
 end
 
 # Check if commands (in aliases/functions) exist
-set --local cmds bat delta eza fd fzf npm nvim pdflatex python3 rg tmux yazi zoxide
+set --local cmds bat delta eza fd fzf npm nvim pdflatex python3 rg tmux zoxide
 for c in $cmds
     cmd_exists $c
 end
@@ -47,7 +47,6 @@ alias shrug "echo \"¯\_(ツ)_/¯ copied to clipboard\" && echo -n \"¯\_(ツ)_/
 alias today "date -u +"%Y%m%d""
 alias v "nvim"
 alias vac ". .venv/bin/activate.fish"
-alias fm "yazi"
 
 # Scripts & functions
 

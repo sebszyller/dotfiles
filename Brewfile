@@ -29,10 +29,10 @@ brew "stow"
 brew "tmux"
 brew "uv"
 brew "wget"
-brew "yazi", args: ["HEAD"]
 brew "zoxide"
 
 cask "claude-code"
+cask "codex"
 cask "ghostty"
 cask "gimp"
 cask "obs"
