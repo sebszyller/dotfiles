@@ -3,7 +3,7 @@ local set = vim.opt
 -- Misc.
 set.clipboard = "unnamedplus"
 set.completeopt = "menu,menuone,noselect"
-set.spelllang = "en_gb"
+set.spelllang = "en_us"
 set.termguicolors = true
 
 -- CMD
