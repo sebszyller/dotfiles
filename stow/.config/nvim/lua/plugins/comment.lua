@@ -3,7 +3,14 @@ return {
         "numToStr/Comment.nvim",
         version = "0.8.0",
         event = "BufReadPre",
-        opts = {},
+        opts = {
+            pre_hook = function()
+                local ft = vim.bo.filetype
+                if ft == "tex" or ft == "plaintex" then
+                    return "%%s"
+                end
+            end,
+        },
     },
     {
         "sebszyller/todo-comments.nvim",
