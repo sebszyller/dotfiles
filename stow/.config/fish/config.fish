@@ -67,7 +67,7 @@ function init_ssh_agent
 
     # Load identities
     ssh-add -l &>/dev/null
-    if test $status -eq 1
+    if test $status -eq 1; and status is-interactive
         # The agent has no identities.
         # Time to add one.
         ssh-add -t 8h &>/dev/null
