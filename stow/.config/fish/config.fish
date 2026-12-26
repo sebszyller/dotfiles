@@ -3,15 +3,15 @@ set -x LC_ALL en_US.UTF-8
 set -x LC_CTYPE en_US.UTF-8
 
 # Dotfiles
-set -gx XDG_CONFIG_HOME ~/.config
-set -gx DOTFILES ~/dotfiles
+set -gx XDG_CONFIG_HOME $HOME/.config
+set -gx DOTFILES $HOME/dotfiles
 set -gx FISH $XDG_CONFIG_HOME/fish
 
 # Env
 source $HOME/.env.fish
 
 # Dev-specific
-set -gx MASON_BINS ~/.local/share/nvim/mason/bin
+set -gx MASON_BINS $HOME/.local/share/nvim/mason/bin
 set -gx PYTHON_INSTALLS /Library/Frameworks/Python.framework/Versions
 set -gx PIP_REQUIRE_VIRTUALENV true
 fish_add_path $PYTHON_INSTALLS/3.11/bin
@@ -50,8 +50,8 @@ function init_ssh_agent
     if test $status -eq 2
         # Could not open a connection to your authentication agent.
         # Load stored agent connection info.
-        if test -r ~/.ssh-agent
-            eval (cat ~/.ssh-agent) >/dev/null
+        if test -r $HOME/.ssh-agent
+            eval (cat $HOME/.ssh-agent) >/dev/null
         end
 
         ssh-add -l &>/dev/null
@@ -59,9 +59,9 @@ function init_ssh_agent
             # Start agent and store agent connection info.
             begin
                 umask 066
-                ssh-agent -c > ~/.ssh-agent
+                ssh-agent -c > $HOME/.ssh-agent
             end
-            eval (cat ~/.ssh-agent) >/dev/null
+            eval (cat $HOME/.ssh-agent) >/dev/null
         end
     end
 
