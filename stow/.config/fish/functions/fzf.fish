@@ -9,5 +9,6 @@ set -gx FZF_DEFAULT_OPTS "
     --prompt='> ' --pointer='❚' --layout=reverse
     --border=rounded"
 
-set -gx FZF_CTRL_R_OPTS "--bind 'ctrl-y:execute-silent(echo -n {1..} | yy)+abort'"
-set -gx FZF_CTRL_T_OPTS "--bind 'ctrl-y:execute-silent(echo -n {} | yy)+abort'"
+set -gx FZF_CTRL_R_TIMEFORMAT '%F'
+set -gx FZF_CTRL_R_OPTS "--header '<CR>: select | <C-c>: abort | <C-y>: yank cmd' --bind 'ctrl-y:execute-silent(printf %s {3..} | yy)+abort'"
+set -gx FZF_CTRL_T_OPTS "--header '<CR>: select | <C-c>: abort | <C-y>: yank path' --bind 'ctrl-y:execute-silent(echo -n {} | yy)+abort'"
