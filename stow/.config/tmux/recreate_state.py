@@ -1,8 +1,6 @@
-from pathlib import Path
-from subprocess import check_output, run, DEVNULL
 import json
-
-# pyright: basic
+from pathlib import Path
+from subprocess import DEVNULL, check_output, run
 
 STATE_FILE = Path.home() / ".tmux_state.json"
 

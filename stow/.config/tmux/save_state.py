@@ -1,11 +1,9 @@
+import datetime
 from dataclasses import dataclass
 from json import dump as js_dump
-import datetime
 from pathlib import Path
 from subprocess import check_output
 from zoneinfo import ZoneInfo
-
-# pyright: basic
 
 STATE_FILE = Path.home() / ".tmux_state.json"
 
