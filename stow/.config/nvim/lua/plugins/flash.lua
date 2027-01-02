@@ -1,6 +1,6 @@
 return {
     "folke/flash.nvim",
-    version = "2.1.0",
+    commit = "5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a",
     event = "VeryLazy",
     config = function()
         require("flash").setup({
