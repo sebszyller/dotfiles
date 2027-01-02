@@ -100,6 +100,7 @@ return {
         })
         local opts = { noremap = true, silent = true }
         -- stylua: ignore start
+        Globals.map("n", "<leader>fb", builtin.buffers,         Globals.extend(opts, { desc = "Open buffers" }))
         Globals.map("n", "<leader>fc", builtin.command_history, Globals.extend(opts, { desc = "Command history" }))
         Globals.map("n", "<leader>fd", builtin.find_files,      Globals.extend(opts, { desc = "Find files" }))
         Globals.map("n", "<leader>fg", builtin.live_grep,       Globals.extend(opts, { desc = "Grep in files" }))
